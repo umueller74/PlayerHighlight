@@ -40,3 +40,7 @@ Filters match the whole player name and ignore case.
 - Only lines with the platform `Steam` in the format shown above are recognized.
 - Only message text is highlighted, not embeds.
 - The plugin patches Discord internals, so a Discord update can break it.
+
+## License
+
+[MIT](LICENSE)
